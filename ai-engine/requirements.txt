@@ -1,0 +1,7 @@
+numpy>=1.26
+scikit-learn>=1.4
+pymupdf>=1.24
+python-docx>=1.1
+sentence-transformers>=3.0   # needs torch; optional at runtime (engine falls back with a warning)
+pytest>=8
+reportlab>=4        # only used to generate test PDFs
